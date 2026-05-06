@@ -1,0 +1,33 @@
+.title-dashboard {
+  margin-top: 4em;
+}
+.title-dashboard h1,
+h2 {
+  text-align: center;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 2rem;
+  margin-top: 2rem;
+  align-items: start;
+}
+
+.dashboard-grid-item-scroll {
+  height: 45rem;
+  overflow: scroll;
+}
+.dashboard-grid-item-scroll::-webkit-scrollbar {
+  display: none;
+  height: 45rem;
+}
+
+@media (max-width: 800px) {
+  .title-dashboard {
+    margin-top: 9em;
+  }
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+}
