@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1763462868853,
+    "userId": "1",
+    "title": "Excellent ! ",
+    "rating": 3,
+    "comment": "Très satisfait du service !",
+    "createdAt": "2025-11-18T10:47:48.853Z"
+  },
+  {
+    "id": 1763569757333,
+    "userId": "10",
+    "title": "MoveUp est top ! ",
+    "rating": 5,
+    "comment": "J'ai repris le sport à mon rythme et ai bénéficié des conseils d'un coach professionnel qui m'a indiqué quels exercices privilégiés. De plus il m'a construit un entraînement adapté à mon emploi du temps.",
+    "createdAt": "2025-11-19T16:29:17.333Z"
+  },
+  {
+    "id": 1763548121027,
+    "userId": "4",
+    "title": "l'app ",
+    "rating": 3,
+    "comment": "ça a l'air tout cassé ",
+    "createdAt": "2025-11-19T10:28:41.027Z"
+  },
+  {
+    "id": 1763562872266,
+    "userId": "7",
+    "title": "Vraiment sympa",
+    "rating": 5,
+    "comment": "J'ai utilisé les 7 jours d'essai offerts pour tester, les exercices sont très facilement compréhensibles. ",
+    "createdAt": "2025-11-19T14:34:32.266Z"
+  },
+  {
+    "id": 1763564122596,
+    "userId": "9",
+    "title": "j'ai mal aux bras",
+    "rating": 4,
+    "comment": "entraînement assez intense, je ne sens plus mes bras. C'est d'une violence sans nom mais je suis assez maso pour dire que j'adore faire du sport et soulever les haltères allez let's go les gars !!!!",
+    "createdAt": "2025-11-19T14:55:22.596Z"
+  },
+  {
+    "id": 1763564369062,
+    "userId": "7",
+    "title": "Super",
+    "rating": 5,
+    "comment": "Ce site m’a fait passer de sportif du frigo à vrai humain musclé. Les séances sont top, les coachs motivent bien et mon canapé est officiellement jaloux. Je recommande ! 💪😆",
+    "createdAt": "2025-11-19T14:59:29.062Z"
+  },
+  {
+    "id": 1763734421936,
+    "userId": "11",
+    "title": "J'adore !!",
+    "rating": 5,
+    "comment": "Je recommande, une application ultra flexible, motivante et parfaite pour ceux qui n'ont pas d'horaires fixes !",
+    "createdAt": "2025-11-21T14:13:41.936Z"
+  },
+  {
+    "id": 1764022598197,
+    "userId": "1",
+    "title": "test",
+    "rating": 3,
+    "comment": "nouvelle routes",
+    "createdAt": "2025-11-24T22:16:38.197Z"
+  }
+]
